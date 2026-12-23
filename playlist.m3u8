@@ -1,0 +1,123 @@
+#EXTM3U
+#EXTINF:-1,TV pirveli
+https://tv.cdn.xsg.ge/gpb-1tv/index.m3u8
+#EXTINF:-1,Tv Pirveli 2
+https://tv.cdn.xsg.ge/gpb-2tv/index.m3u8
+#EXTINF:-1,Tv imedi
+https://tv.cdn.xsg.ge/imedihd/index.m3u8
+#EXTINF:-1,formula
+https://c4635.cdn.xsg.ge/c4635/TVFormula/index.m3u8
+#EXTINF:-1,Rustavi 2
+https://live8.mar.tv/1/4rd/index.m3u8
+#EXTINF:-1,Maestro TV
+https://live4.mar.tv/220436ab0f53d3a1dff73fb59b70572e6118bb6938996c96c7b2565120c10949/352m/index.m3u8
+#EXTINF:-1,Kavkasia tv
+https://live2.mar.tv/220436ab0f53d3a1dff73fb59b70572e6118bb6938996c96c7b2565120c10949/6e/index.m3u8
+#EXTINF:-1,rossia 1
+https://stream.smotrim.ru/hls2/russia_hd/playlist_6.m3u8
+#EXTINF:-1,Звезда
+https://tvchannelstream1.tvzvezda.ru/cdn/tvzvezda/playlist_hdhigh.m3u8
+#EXTINF:-1,ТВЦ
+https://tvc-hls.cdnvideo.ru/tvc-res/smil:vd9221_2.smil/playlist.m3u8
+#EXTINF:-1,МИР
+https://hls-mirtv.cdnvideo.ru/mirtv-parampublish/mirtv_2500/playlist.m3u8
+#EXTINF:-1,СПАС
+https://tvspas.mediacdn.ru/cdn/spas/playlist.m3u8
+#EXTINF:-1,2x2
+https://vsd115.okcdn.ru/hls/5989330520712.m3u8/sig/ZXjBFDBeMGI/expires/1798033965317/srcIp/82.233.140.73/urls/185.226.55.85/clientType/0/srcAg/CHROME/mid/7022731468424/video.m3u8?p
+#EXTINF:-1,8 канал
+https://v4.proofix.ru/8tv-russia/index.m3u8?
+#EXTINF:-1,TV BRICS
+https://rusbrics.mediacdn.ru/cdn/brics/russian/tracks-v1a1/mono.ts.m3u8?
+#EXTINF:-1,NTV
+https://cdn.ntv.ru/ntv-msk_hd/index.m3u8
+#EXTINF:-1,NTV +1
+https://cdn.ntv.ru/ntv1/index.m3u8
+#EXTINF:-1,NTV +2
+https://cdn.ntv.ru/ntv2/index.m3u8
+#EXTINF:-1,NTV+4
+https://cdn.ntv.ru/ntv4/index.m3u8
+#EXTINF:-1,NTV +7
+https://cdn.ntv.ru/ntv7/index.m3u8
+#EXTINF:-1,Первый
+https://zabava-htlive.cdn.ngenix.net/hls/CH_1TVSD/variant.m3u8
+#EXTINF:-1,Antenta 70s movie
+https://live.antenna-tv.com/70s/index.m3u8
+#EXTINF:-1,Antenna 80s movies
+https://live.antenna-tv.com/80s/index.m3u8
+#EXTINF:-1,Antenna tv comedy
+https://live.antenna-tv.com/komedii-boeviki/index.m3u8
+#EXTINF:-1,Antena Adventure
+https://live.antenna-tv.com/priklyucheniya/index.m3u8
+#EXTINF:-1,Don kino
+https://streaming.thestream.cyou/live/44-req_offset_28000000-req_window_0-3k_v5.m3u8
+#EXTINF:-1,Enisey
+https://hls-eniseytv.cdnvideo.ru/eniseytv/stream1/tracks-v1a1/mono.ts.m3u8?hls_proxy_host=c7b2a223e2092790e47983474eafe56a
+#EXTINF:-1,Eurasia
+https://infochh.trkeurasia.ru/hlsinfoch/infochhd.m3u8
+#EXTINF:-1,Fon music
+https://tntm.mediacdn.ru/cdn/tntmusic/tracks-v2a1/mono.ts.m3u8?filter.tracks=v1v2v3v4v5a1
+#EXTINF:-1,Fon tv
+https://fonstreams.mediacdn.ru/stream/fontvclear/tracks-v5a1/mono.ts.m3u8
+#EXTINF:-1,Friday tv
+https://vod.tuva.ru/friday/tracks-v1a1/mono.ts.m3u8
+#EXTINF:-1,Kinoserya
+https://fs.uplink.kz/kinoseria/mono.m3u8?token=onlinetv
+#EXTINF:-1,Kuraj TV
+https://bsttv.bonus-tv.ru/cdn/kurai/tracks-v1a1/mono.ts.m3u8?filter.tracks=v1v2v3a1
+#EXTINF:-1,Maidan
+https://live-maidantv.cdnvideo.ru/maidantv/maidantv.smil/tracks-v1a1/mono.ts.m3u8?hls_proxy_host=ba821cfe2018dec6450494ceaaf5db75
+#EXTINF:-1,MIR
+https://tvcdn01.oktv.kz/tv/mir/tracks-v1a1/mono.m3u8
+#EXTINF:-1,Moskva 24
+https://stream.smotrim.ru/hls/givc8/playlist_4.m3u8
+#EXTINF:-1,Nasha Tema
+https://fonbet.mediacdn.ru/live/nashatema/tracks-v1a1/mono.ts.m3u8?token=cdn
+#EXTINF:-1,TV Krimskiy
+https://live1.1tvcrimea.ru/1tvcrimea.m3u8
+#EXTINF:-1,Prima TV
+https://tele2dvrnat01-02.cdnvideo.ru/stream/NAT_Prima/hls/1920x1080@4504/playlist.m3u8
+#EXTINF:-1,Radost Moya
+https://radm.mediacdn.ru/cdn/radost/playlist_sdhigh.m3u8
+#EXTINF:-1,RBK-TV
+https://f78lz4fal0.a.trbcdn.net/cdnvideo/rbctvhd_720p/index.m3u8?e=cdnvideo&t=3krCce
+#EXTINF:-1,Red Line
+https://s55766.cdn.ngenix.net/s55766-media-origin/rline_high/tracks-v1a1/mono.m3u8
+#EXTINF:-1,RT Documentary
+https://rt-doc.rttv.com/dvr/rtdru/rtdru360/index.m3u8
+#EXTINF:-1,Rossia 2
+https://stream.smotrim.ru/hls2/russia1_plus2/playlist_5.m3u8
+#EXTINF:-1,rossia 3
+https://stream.smotrim.ru/hls2/russia1_plus3/playlist_5.m3u8
+#EXTINF:-1,russia 4
+https://live-gtrk.smotrim.ru/vgtrk/5/russia1-hd/track_104_283b0546/chunklist.m3u8
+#EXTINF:-1,rossia 5
+https://live-gtrk.smotrim.ru/vgtrk/8/russia1-hd/track_104_2270a461/chunklist.m3u8
+#EXTINF:-1,Russia 6
+https://live-gtrk.smotrim.ru/vgtrk/9/russia1-hd/track_104_37942d5c/chunklist.m3u8
+#EXTINF:-1,Russia K
+https://famelack.com/tv/ru/8mu9CSmgxMfxh1
+#EXTINF:-1,Ruskiy Roman
+https://vod.tuva.ru/rusroman/tracks-v1a1/mono.ts.m3u8
+#EXTINF:-1,Salyam
+https://bsttv.bonus-tv.ru/cdn/salyam/tracks-v2a1/mono.ts.m3u8?filter.tracks=v2v3v4a1
+#EXTINF:-1,Samara GIS
+https://tv.samaragis.ru/new/new/tracks-v1a1/0/stream.m3u8
+#EXTINF:-1,Sever
+https://2vko9pchwon.a.trbcdn.net/livemaster/8ilgc_cw63ucn03p.smil/3f20cb8596a6608116964f9a6d548b9d--livemaster--n1uoh02mo5_stream2--tracks-v1a1--mono.m3u8?hls_proxy_host=ec9cd910e6c346db2b10a4c2dc95f234
+#EXTINF:-1,Shanson TV
+https://streaming.thestream.cyou/live/7009-req_offset_28000000-req_window_0-3k_v5.m3u8
+#EXTINF:-1,Smotrim fakty
+https://stream.smotrim.ru/hls/fasttv06/playlist_3.m3u8
+#EXTINF:-1,Smotrim Garkogo
+https://stream.smotrim.ru/hls2/fasttv07/playlist_3.m3u8
+#EXTINF:-1,Smotrim K1
+https://stream.smotrim.ru/hls2/fasttv08/playlist_2.m3u8
+#EXTINF:-1,Smotrim Klassika
+https://stream.smotrim.ru/hls/fasttv03/playlist_3.m3u8
+#EXTINF:-1,Smotrim Lyubov
+https://stream.smotrim.ru/hls/fasttv01/playlist_2.m3u8
+#EXTINF:-1,Smotrim Prazdink
+https://stream.smotrim.ru/hls/fasttv04/playlist_3.m3u8
+#EXTINF:-1,Smotrim Serial
+https://stream.smotrim.ru/hls3/fasttv10/playlist_1.m3u8
